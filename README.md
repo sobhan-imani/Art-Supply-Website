@@ -6,7 +6,7 @@
 Browse a catalogue, fill a cart, check out, pay, and follow every order on a
 tracking timeline, all managed from the Django admin.
 
-[![CI](https://github.com/sobhan-imani/art-supply-website/actions/workflows/ci.yml/badge.svg)](https://github.com/sobhan-imani/art-supply-website/actions/workflows/ci.yml)
+[![CI](https://github.com/sobhan-imani/Art-Supply-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/sobhan-imani/Art-Supply-Website/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-4.1-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![DRF](https://img.shields.io/badge/DRF-JWT-A30000?style=flat-square&logo=django&logoColor=white)](https://www.django-rest-framework.org/)
@@ -87,11 +87,11 @@ tracking timeline, all managed from the Django admin.
 **Prerequisites:** Python 3.11+ and Git.
 
 ```bash
-git clone https://github.com/sobhan-imani/art-supply-website.git
+git clone https://github.com/sobhan-imani/Art-Supply-Website.git
 ```
 
 ```bash
-cd art-supply-website
+cd Art-Supply-Website
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -111,7 +111,7 @@ python manage.py runserver
 
 That is all development needs. SQLite, e-mail printed to the console and
 `DEBUG=1` are the defaults, so no `.env` file is required to get started (see
-[Configuration](#configuration) for production). Add a few categories and
+[Configuration](#-configuration) for production). Add a few categories and
 items in the admin to fill the shop.
 
 ---
